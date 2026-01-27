@@ -1,5 +1,5 @@
-# data_ang.R - DESC
-# /home/mosquia/Active/WORKSHOP_JRC_MSE-MAY2022/data_ang.R
+# data_ang.R -  anf.27.3a46
+# gallery//data.R
 
 # Copyright (c) WUR, 2022.
 # Author: Iago MOSQUEIRA (WMR) <iago.mosqueira@wur.nl>
@@ -19,13 +19,13 @@ nit <- 100
 
 # LOAD anglerfish SS3 run
 
-ang <- readOutputss3('bootstrap/data/ang/')
+ang <- readOutputss3('boot/data/ang/')
 
 # --- BUILD om
 
 # BUILD objects
 
-stk <- readFLSss3('bootstrap/data/ang/', wtatage=TRUE)
+stk <- readFLSss3('boot/data/ang/', wtatage=TRUE)
 range(stk, c("minfbar", "maxfbar")) <- c(3, 15)
 
 srr <- buildFLSRss3(ang)
