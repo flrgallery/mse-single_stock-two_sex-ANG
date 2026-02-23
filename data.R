@@ -64,6 +64,7 @@ sur <- FLIndices(
     range=c(startf=0.75, endf=0.75))
 )
 
+# TODO: FIX in ss3om
 dimnames(sur[[1]])<-list(unit='unique', season='all')
 dimnames(sur[[2]])<-list(unit='unique', season='all')
 
